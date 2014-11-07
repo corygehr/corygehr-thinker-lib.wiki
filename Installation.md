@@ -1,0 +1,1 @@
+The thon-thinker-lib package can be installed through Composer. Simply add 'thon-thinker-lib' to your composer.json file under "requires" and then run 'composer update' and 'composer install'.
