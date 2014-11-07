@@ -1,3 +1,5 @@
 Tests are executed through Travis CI every time a commit is made to the 'development' or 'master' branches. You can view their statuses on the home page for this repository.
 
 Tests **must** be created for every class included in this library to ensure its functionality remains consistent over time. Additionally, they should be updated each time an existing class changes to ensure all cases are being covered.
+
+All test files are located in the /tests/ directory.
