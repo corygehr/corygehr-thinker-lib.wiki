@@ -1,0 +1,1 @@
+Tests are executed through Travis CI every time a commit is made to the 'development' or 'master' branches. You can view their statuses on the home page for this repository.
