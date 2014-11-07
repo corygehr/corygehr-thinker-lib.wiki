@@ -22,7 +22,7 @@ string Variable Value OR NULL on failure
 
 `Request::cookie('sid');`
 
-*Get the required value from the 'id' cookie*
+*Get the required value from the 'sid' cookie*
 
 `Request::cookie('sid', true);`
 
