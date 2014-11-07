@@ -1,0 +1,1 @@
+Copyright (c) Penn State Dance Marathon. All rights reserved.
