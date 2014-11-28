@@ -8,7 +8,7 @@ Contains the 'Controller' abstract class, which all controllers in the THINKer F
 
 * ReflectionClass
 
-###Fields
+###Properties
 
 **protected**
 
@@ -46,7 +46,7 @@ The constructor does the following:
   * Note that the existence of the specified view is not verified until later in the page load process
 * Determines the proper session class to use
   * If no session_class has been specified in the application configuration, it defaults to 'Open', which makes the page publicly available
-* Loads the session into the local 'session' field
+* Loads the session into the local 'session' property
 * Determines, based on the session class, if the user is authorized to load the page
   * If the user is not authorized, they could still gain access if 'allowOpenAccess' is 'true' for the controller
 
@@ -125,7 +125,7 @@ mixed Value passed
 ***
 
 ####toArray()
-Returns the contents of the controller object in a key->value format (ex. the $name field becomes the 'name' index in the returned array)
+Returns the contents of the controller object in a key->value format (ex. the $name property becomes the 'name' index in the returned array)
 
 **Params**
 
