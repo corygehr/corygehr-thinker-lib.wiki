@@ -23,5 +23,6 @@ Pushes a message to the notification stack
 
 `\Thinker\Framework\Notification::push("Welcome to THINKer!", 'info');`
 
-*Push an error an clear other notfiications*
+*Push an error and clear other notfiications*
+
 `\Thinker\Framework\Notification::push("An error has occurred.", 'error', true);`
